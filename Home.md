@@ -10,6 +10,11 @@
   * [함께하기한 챌린지 리스트 조회](ㅇ)
   * [테마 별 챌린지 리스트 조회](ㅇ)
 
+* 챌린지 인증 관련
+  * [챌린지 인증하기](ㅇ)
+  * [신고 할 수 있는 이미지 리스트 조회](ㅇ)
+  * [해당 챌린지에서 이상한 사진 신고](ㅇ)
+
 * 모두의 어스
   * [카테고리 리스트 조회](https://github.com/urth-developer/server/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
   * [카테고리별 챌린지 리스트 조회](https://github.com/urth-developer/server/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EB%B3%84-%EC%B1%8C%EB%A6%B0%EC%A7%80-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
@@ -17,6 +22,9 @@
   * [검색 키워드 리스트 조회](https://github.com/urth-developer/server/wiki/%EA%B2%80%EC%83%89-%ED%82%A4%EC%9B%8C%EB%93%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
   * [챌린지 검색결과 조회](https://github.com/urth-developer/server/wiki/%EC%B1%8C%EB%A6%B0%EC%A7%80-%EA%B2%80%EC%83%89%EA%B2%B0%EA%B3%BC-%EC%A1%B0%ED%9A%8C)
   * [챌린지 개설](ㅇ)
+  * [챌린지 상세보기](https://github.com/urth-developer/server/wiki/%EC%B1%8C%EB%A6%B0%EC%A7%80-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
+  * [챌린지 참여 유저 리스트 조회](https://github.com/urth-developer/server/wiki/%EC%B1%8C%EB%A6%B0%EC%A7%80-%EC%B0%B8%EC%97%AC-%EC%9C%A0%EC%A0%80-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
+  * [챌린지 한줄 응원 등록](https://github.com/urth-developer/server/wiki/%EC%B1%8C%EB%A6%B0%EC%A7%80-%ED%95%9C%EC%A4%84-%EC%9D%91%EC%9B%90-%EB%93%B1%EB%A1%9D)
  
 * 우리의 어스(나)
   * [유저의 정보 조회](ㅇ)
@@ -24,6 +32,7 @@
 * 우리의 어스(친구)
   * [친구 목록 조회](https://github.com/urth-developer/server/wiki/%EC%9C%A0%EC%A0%80%EC%9D%98-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
   * [친구 상세 정보 조회](https://github.com/urth-developer/server/wiki/%EC%B9%9C%EA%B5%AC-%EC%83%81%EC%84%B8-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
+  * [친구 검색](ㅇ)
   * [친구 추가](ㅇ)
 
 * 마이페이지
