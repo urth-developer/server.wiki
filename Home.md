@@ -32,11 +32,11 @@
 * 우리의 어스(친구)
   * [친구 목록 조회](https://github.com/urth-developer/server/wiki/%EC%B9%9C%EA%B5%AC-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
   * [친구 상세 정보 조회](https://github.com/urth-developer/server/wiki/%EC%B9%9C%EA%B5%AC-%EC%83%81%EC%84%B8-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
-  * [친구 검색](ㅇ)
-  * [친구 추가](ㅇ)
+  * [친구 검색](https://github.com/urth-developer/server/wiki/%EC%B9%9C%EA%B5%AC-%EA%B2%80%EC%83%89)
+  * [친구 추가](https://github.com/urth-developer/server/wiki/%EC%B9%9C%EA%B5%AC-%EC%B6%94%EA%B0%80)
 
 * 마이페이지
-  * [챌린지 개설 신청내역 조회](ㅇ)
+  * [챌린지 개설 신청내역 조회](https://github.com/urth-developer/server/wiki/%EC%B1%8C%EB%A6%B0%EC%A7%80-%EA%B0%9C%EC%84%A4-%EC%8B%A0%EC%B2%AD-%EB%82%B4%EC%97%AD-%EC%A1%B0%ED%9A%8C)
   * [어스에 건의하기](ㅇ)
   * [서비스 소개 조회](ㅇ)
   * [약관 및 동의 내용 조회](ㅇ)
