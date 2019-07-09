@@ -41,6 +41,7 @@
 * 우리의 어스(친구)
   * [친구 목록 조회](https://github.com/urth-developer/server/wiki/%EC%B9%9C%EA%B5%AC-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
   * [친구 상세 정보 조회](https://github.com/urth-developer/server/wiki/%EC%B9%9C%EA%B5%AC-%EC%83%81%EC%84%B8-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
+  * [친구 타임라인 조회](https://github.com/urth-developer/server/wiki/%EC%B9%9C%EA%B5%AC-%ED%83%80%EC%9E%84%EB%9D%BC%EC%9D%B8-%EC%A1%B0%ED%9A%8C)
   * [친구 검색](https://github.com/urth-developer/server/wiki/%EC%B9%9C%EA%B5%AC-%EA%B2%80%EC%83%89)
   * [친구 추가](https://github.com/urth-developer/server/wiki/%EC%B9%9C%EA%B5%AC-%EC%B6%94%EA%B0%80)
 
