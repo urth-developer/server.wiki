@@ -24,7 +24,6 @@
   * [해당 챌린지에서 이상한 사진 신고](ㅇ)
 
 * 모두의 어스
-  * [카테고리 리스트 조회](https://github.com/urth-developer/server/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
   * [카테고리별 챌린지 리스트 조회](https://github.com/urth-developer/server/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EB%B3%84-%EC%B1%8C%EB%A6%B0%EC%A7%80-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
   * [인기 TOP10 챌린지 리스트 조회](ㅇ)
   * [검색 키워드 리스트 조회](https://github.com/urth-developer/server/wiki/%EA%B2%80%EC%83%89-%ED%82%A4%EC%9B%8C%EB%93%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
