@@ -18,7 +18,6 @@ Content-Type: application/json
 **챌린지 top10 리스트 조회 성공**
 
 ```json
-{
     {
     "status": 200,
     "success": true,
@@ -97,7 +96,6 @@ Content-Type: application/json
             "creator": 8
         }
     ]
-}
 }
 ```
 
