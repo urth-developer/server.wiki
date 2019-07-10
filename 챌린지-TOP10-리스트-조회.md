@@ -19,36 +19,85 @@ Content-Type: application/json
 
 ```json
 {
-    "status" : 200,
-    "message" : "top10 챌린지 리스트 조회 성공했습니다.",
-    "data" : [
-      {
-        "challengeIdx": "챌린지 IDX",
-        "name":"챌린지 이름",
-        "category":"챌린지 카테고리",
-        "explanation" :"챌린지 설명",
-        "image":"챌린지 이미지",
-        "count":"해당 챌린지 유저 인증 횟수"
-      },
-      {
-         "challengeIdx": "챌린지 IDX",
-        "name":"챌린지 이름",
-        "category":"챌린지 카테고리",
-        "explanation" :"챌린지 설명",
-        "image":"챌린지 이미지",
-        "count":"해당 챌린지 유저 인증 횟수"
-      },
-      {
-         "challengeIdx": "챌린지 IDX",
-        "name":"챌린지 이름",
-        "category":"챌린지 카테고리",
-        "explanation" :"챌린지 설명",
-        "image":"챌린지 이미지",
-        "count":"해당 챌린지 유저 인증 횟수"
-        
-      }
-      ...
+    {
+    "status": 200,
+    "success": true,
+    "message": "top10 챌린지 리스트 조회 성공했습니다.",
+    "data": [
+        {
+            "challengeIdx": 2,
+            "name": "화장품",
+            "explanation": "화장품",
+            "image": "1",
+            "count": 5,
+            "category": "1",
+            "creator": 2
+        },
+        {
+            "challengeIdx": 3,
+            "name": "Challenge Example1",
+            "explanation": "Challenge Example1",
+            "image": "1",
+            "count": 5,
+            "category": "2",
+            "creator": 3
+        },
+        {
+            "challengeIdx": 4,
+            "name": "Challenge Example2",
+            "explanation": "Challenge Example2",
+            "image": "1",
+            "count": 3,
+            "category": "3",
+            "creator": 4
+        },
+        {
+            "challengeIdx": 1,
+            "name": "텀블러 챌린지",
+            "explanation": "텀블러",
+            "image": "1",
+            "count": 2,
+            "category": "1",
+            "creator": 1
+        },
+        {
+            "challengeIdx": 5,
+            "name": "Challenge Example3",
+            "explanation": "Challenge Example3",
+            "image": "1",
+            "count": 1,
+            "category": "4",
+            "creator": 5
+        },
+        {
+            "challengeIdx": 6,
+            "name": "Challenge Example4",
+            "explanation": "Challenge Example4",
+            "image": "1",
+            "count": 1,
+            "category": "5",
+            "creator": 6
+        },
+        {
+            "challengeIdx": 7,
+            "name": "Challenge Example5",
+            "explanation": "Challenge Example5",
+            "image": "1",
+            "count": 1,
+            "category": "3",
+            "creator": 7
+        },
+        {
+            "challengeIdx": 8,
+            "name": "빨대",
+            "explanation": "빨대",
+            "image": "1",
+            "count": 0,
+            "category": "4",
+            "creator": 8
+        }
     ]
+}
 }
 ```
 
