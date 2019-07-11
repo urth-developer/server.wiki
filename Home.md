@@ -52,11 +52,11 @@
   * [프로필 수정](https://github.com/urth-developer/server/wiki/%ED%94%84%EB%A1%9C%ED%95%84-%EC%88%98%EC%A0%95)
   * [챌린지 개설 신청내역 조회](https://github.com/urth-developer/server/wiki/%EC%B1%8C%EB%A6%B0%EC%A7%80-%EA%B0%9C%EC%84%A4-%EC%8B%A0%EC%B2%AD-%EB%82%B4%EC%97%AD-%EC%A1%B0%ED%9A%8C)
   * [어스에 건의하기](https://github.com/urth-developer/server/wiki/%EC%96%B4%EC%8A%A4%EC%97%90-%EA%B1%B4%EC%9D%98-%ED%95%98%EA%B8%B0)
-  * [서비스 소개 조회](ㅇ)
-  * [약관 및 동의 내용 조회](ㅇ)
-  * [버전 정보 조회](ㅇ)
-  * [알람 설정 정보 조회](ㅇ)
-  * [알람 설정 바꾸기](ㅇ)
+  * [서비스 소개 조회](ㅇ) **클라에서**
+  * [약관 및 동의 내용 조회](ㅇ) **클라에서**
+  * [버전 정보 조회](ㅇ) **클라에서**
+  * [알람 설정 정보 조회](ㅇ) **안함**
+  * [알람 설정 바꾸기](ㅇ) **안함**
   
 
 
