@@ -18,7 +18,7 @@ Content-Type: application/json
 **챌린지 top10 리스트 조회 성공**
 
 ```json
-   {
+  {
     "status": 200,
     "success": true,
     "message": "top10 챌린지 리스트 조회 성공했습니다.",
@@ -28,56 +28,56 @@ Content-Type: application/json
             "image": "https://sopt24.s3.ap-northeast-2.amazonaws.com/1559915168292.jpeg",
             "name": "Challenge Example1",
             "count": 7,
-            "creator": "id3"
+            "creator": "nickname3"
         },
         {
             "challengeIdx": 1,
             "image": "https://sopt24.s3.ap-northeast-2.amazonaws.com/1559915168292.jpeg",
             "name": "텀블러 챌린지",
             "count": 5,
-            "creator": "id1"
+            "creator": "nickname1"
         },
         {
             "challengeIdx": 2,
             "image": "https://sopt24.s3.ap-northeast-2.amazonaws.com/1559915168292.jpeg",
             "name": "화장품",
             "count": 5,
-            "creator": "id2"
+            "creator": "nickname2"
         },
         {
             "challengeIdx": 4,
             "image": "https://sopt24.s3.ap-northeast-2.amazonaws.com/1559915168292.jpeg",
             "name": "Challenge Example2",
             "count": 3,
-            "creator": "id4"
+            "creator": "nickname4"
         },
         {
             "challengeIdx": 5,
             "image": "https://sopt24.s3.ap-northeast-2.amazonaws.com/1559915168292.jpeg",
             "name": "Challenge Example3",
             "count": 1,
-            "creator": "id5"
+            "creator": "nickname5"
         },
         {
             "challengeIdx": 6,
             "image": "https://sopt24.s3.ap-northeast-2.amazonaws.com/1559915168292.jpeg",
             "name": "Challenge Example4",
             "count": 1,
-            "creator": "id15@example.com"
+            "creator": "example1"
         },
         {
             "challengeIdx": 7,
             "image": "https://sopt24.s3.ap-northeast-2.amazonaws.com/1559915168292.jpeg",
             "name": "Challenge Example5",
             "count": 1,
-            "creator": "id6@example.com"
+            "creator": "example6"
         },
         {
             "challengeIdx": 8,
             "image": "https://sopt24.s3.ap-northeast-2.amazonaws.com/1559915168292.jpeg",
             "name": "빨대",
             "count": 0,
-            "creator": "id8@example.com"
+            "creator": "example8"
         },
         {
             "challengeIdx": 9,
