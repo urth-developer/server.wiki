@@ -25,7 +25,7 @@
 * 챌린지 인증 관련
   * [챌린지 인증하기](https://github.com/urth-developer/server/wiki/%EC%B1%8C%EB%A6%B0%EC%A7%80-%EC%9D%B8%EC%A6%9D%ED%95%98%EA%B8%B0)**잘됨**
   * [신고 할 수 있는 이미지 리스트 조회](https://github.com/urth-developer/server/wiki/%EC%8B%A0%EA%B3%A0-%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8A%94-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)**잘됨**
-  * [해당 챌린지에서 이상한 사진 신고](https://github.com/urth-developer/server/wiki/%ED%95%B4%EB%8B%B9-%EC%B1%8C%EB%A6%B0%EC%A7%80%EC%97%90%EC%84%9C-%EC%9D%B4%EC%83%81%ED%95%9C-%EC%82%AC%EC%A7%84-%EC%8B%A0%EA%B3%A0)
+  * [해당 챌린지에서 이상한 사진 신고](https://github.com/urth-developer/server/wiki/%ED%95%B4%EB%8B%B9-%EC%B1%8C%EB%A6%B0%EC%A7%80%EC%97%90%EC%84%9C-%EC%9D%B4%EC%83%81%ED%95%9C-%EC%82%AC%EC%A7%84-%EC%8B%A0%EA%B3%A0)**잘됨**
 
 * 모두의 어스
   * [카테고리별 챌린지 리스트 조회](https://github.com/urth-developer/server/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EB%B3%84-%EC%B1%8C%EB%A6%B0%EC%A7%80-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)**잘됨**
