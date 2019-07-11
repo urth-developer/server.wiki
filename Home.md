@@ -20,7 +20,7 @@
   * [어스 성과 요약](https://github.com/urth-developer/server/wiki/%EC%96%B4%EC%8A%A4-%EC%84%B1%EA%B3%BC-%EC%9A%94%EC%95%BD)
   * [즐겨찾기한 챌린지 리스트 조회](https://github.com/urth-developer/server/wiki/%EC%A6%90%EA%B2%A8%EC%B0%BE%EA%B8%B0%ED%95%9C-%EC%B1%8C%EB%A6%B0%EC%A7%80-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
   * [함께하기한 챌린지 리스트 조회](https://github.com/urth-developer/server/wiki/%ED%95%A8%EA%BB%98%ED%95%98%EA%B8%B0-%EC%B1%8C%EB%A6%B0%EC%A7%80-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
-  * [테마 별 챌린지 리스트 조회](ㅇ)
+  * [오늘의 챌린지 리스트 조회](https://github.com/urth-developer/server/wiki/%EC%98%A4%EB%8A%98%EC%9D%98-%EC%B1%8C%EB%A6%B0%EC%A7%80-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
 
 * 챌린지 인증 관련
   * [챌린지 인증하기](https://github.com/urth-developer/server/wiki/%EC%B1%8C%EB%A6%B0%EC%A7%80-%EC%9D%B8%EC%A6%9D%ED%95%98%EA%B8%B0)
