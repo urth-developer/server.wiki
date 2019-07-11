@@ -34,7 +34,6 @@
   * [챌린지 검색결과 조회](https://github.com/urth-developer/server/wiki/%EC%B1%8C%EB%A6%B0%EC%A7%80-%EA%B2%80%EC%83%89%EA%B2%B0%EA%B3%BC-%EC%A1%B0%ED%9A%8C)
   * [챌린지 개설](https://github.com/urth-developer/server/wiki/%EC%B1%8C%EB%A6%B0%EC%A7%80-%EA%B0%9C%EC%84%A4)
   * [챌린지 상세보기](https://github.com/urth-developer/server/wiki/%EC%B1%8C%EB%A6%B0%EC%A7%80-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
-  * [챌린지 참여 유저 리스트 조회](https://github.com/urth-developer/server/wiki/%EC%B1%8C%EB%A6%B0%EC%A7%80-%EC%B0%B8%EC%97%AC-%EC%9C%A0%EC%A0%80-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
   * [챌린지 한줄 응원 등록](https://github.com/urth-developer/server/wiki/%EC%B1%8C%EB%A6%B0%EC%A7%80-%ED%95%9C%EC%A4%84-%EC%9D%91%EC%9B%90-%EB%93%B1%EB%A1%9D)
   * [챌린지 한줄 응원 리스트 조회](https://github.com/urth-developer/server/wiki/%EC%B1%8C%EB%A6%B0%EC%A7%80-%ED%95%9C%EC%A4%84-%EC%9D%91%EC%9B%90-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
  
