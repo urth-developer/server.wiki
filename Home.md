@@ -36,8 +36,8 @@
   * [챌린지 상세보기](https://github.com/urth-developer/server/wiki/%EC%B1%8C%EB%A6%B0%EC%A7%80-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)**잘됨**
   * [챌린지 한줄 응원 등록](https://github.com/urth-developer/server/wiki/%EC%B1%8C%EB%A6%B0%EC%A7%80-%ED%95%9C%EC%A4%84-%EC%9D%91%EC%9B%90-%EB%93%B1%EB%A1%9D)**잘됨**
   * [챌린지 한줄 응원 리스트 조회](https://github.com/urth-developer/server/wiki/%EC%B1%8C%EB%A6%B0%EC%A7%80-%ED%95%9C%EC%A4%84-%EC%9D%91%EC%9B%90-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)**잘됨**
-  * [함께하기 챌린지 추가](https://github.com/urth-developer/server/wiki/%ED%95%A8%EA%BB%98%ED%95%98%EA%B8%B0-%EC%B1%8C%EB%A6%B0%EC%A7%80-%EC%82%AD%EC%A0%9C) **잘됨**
- * [함께하기 챌린지 삭제](https://github.com/urth-developer/server/wiki/%ED%95%A8%EA%BB%98%ED%95%98%EA%B8%B0-%EC%B1%8C%EB%A6%B0%EC%A7%80-%EC%B6%94%EA%B0%80) **잘됨**
+  * [함께하기 챌린지 삭제](https://github.com/urth-developer/server/wiki/%ED%95%A8%EA%BB%98%ED%95%98%EA%B8%B0-%EC%B1%8C%EB%A6%B0%EC%A7%80-%EC%82%AD%EC%A0%9C) **잘됨**
+  * [함께하기 챌린지 추가](https://github.com/urth-developer/server/wiki/%ED%95%A8%EA%BB%98%ED%95%98%EA%B8%B0-%EC%B1%8C%EB%A6%B0%EC%A7%80-%EC%B6%94%EA%B0%80) **잘됨**
  
 * 우리의 어스(나)
   * [유저의 정보 조회](https://github.com/urth-developer/server/wiki/%EC%9C%A0%EC%A0%80%EC%9D%98-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)**잘됨**
